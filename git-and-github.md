@@ -20,6 +20,7 @@ __Using Git & GitHub__
     * [what is version control?](https://www.atlassian.com/git/tutorials/what-is-version-control)
     * [collaborative workflows explained](https://www.atlassian.com/git/tutorials/comparing-workflows)
     * [resolving conflicts with GitKraken](https://blog.axosoft.com/learn-git-merge-conflict/)
+* [Built with Branches](https://github.com/HackYourFutureBelgium/built-with-branches) - a simple project to study in depth
 * [resources from the precourse](https://github.com/HackYourFutureBelgium/precourse/blob/master/6-GitHub.md)
 * The best resources for transitioning from GitKraken to the terminal
     1. [git-it](https://github.com/jlord/git-it-electron/) (a downloadable tutorial on how to use git & github)
