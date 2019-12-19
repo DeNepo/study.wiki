@@ -1,3 +1,3 @@
-## [Awesome Links](awesome-links)
+## [Awesome Links](Home)
 
 * [Open Education](Open-Education)
