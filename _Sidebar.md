@@ -1,5 +1,6 @@
 ## [Awesome Links](Home)
 
-* [Git & GitHub](git-and-github)
+* [Git and GitHub](git-and-github)
 * [Project Methodology](project-methodology)
+* [HTML and CSS](html-and-css)
 * [Open Education](Open-Education)
